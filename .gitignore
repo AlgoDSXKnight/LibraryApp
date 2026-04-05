@@ -1,0 +1,13 @@
+# Git Ignore
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+vendor/
+node_modules/
+.vscode/
+.idea/
+.env
+config.local.php
